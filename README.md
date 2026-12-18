@@ -6,9 +6,19 @@
 
 ## 安装
 
+Linux（默认）：
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nanxiangwanwan/upload/master/install.sh | sh
 ```
+
+Mac（自动识别 Apple 芯片或 Intel 芯片）：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/nanxiangwanwan/upload/master/install.sh | sh -s -- -os mac
+```
+
+也可以通过 `-os linux` 显式指定 Linux。使用管道时需要 `sh -s --` 才能传递参数。
 
 查看版本：
 
